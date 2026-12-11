@@ -22,7 +22,12 @@
 	<link rel="stylesheet" href="stylesheets/skeleton.css">
 	<link rel="stylesheet" href="stylesheets/layout.css">
     <link rel="stylesheet" href="stylesheets/flexslider.css">
-    <link rel="stylesheet" href="stylesheets/prettyPhoto.css">
+  <link rel="stylesheet" href="stylesheets/my style.css">
+
+
+
+    
+    
     
     <!-- CSS
   ================================================== -->
@@ -41,6 +46,15 @@
 	<link rel="apple-touch-icon" sizes="72x72" href="images/apple-touch-icon-72x72.png">
 	<link rel="apple-touch-icon" sizes="114x114" href="images/apple-touch-icon-114x114.png">
 
+  <script>
+    function show()
+    {
+      a1=s1.value
+      a2=s2.value
+      a3=s3.value
+      document.getElementById("t1").innerHTML="你的帳號是" +a1+"，你的密碼是"+a2+"，你的生日是"+a3
+    }
+  </script>
 </head>
 <body class="wrap">
 
@@ -119,8 +133,25 @@
 </div>
 
 <div class="tagline">
-      <p>Welcome to <strong>Icebrrrg</strong>, a free responsive website template that is cool as ice.<br />
-        Simple. Minimal. Easy-to-use.
+      <p>
+        日期時間元件
+     </p>
+      <hr>
+      <p class="b1">
+        帳號:<input class="b1" id="s1" onkeyup="show()" type="text">
+      </p>
+       <p class="b1">
+        密碼:<input class="b1" id="s2" onkeyup="show()" type="password">
+      </p>
+       <p class="b1">
+        生日:<input class="b1" id="s3" onchange="show()" type="date">
+      </p>
+        <p class="b1">
+      ,
+      </p>
+        </p>
+        <p id="t1" class="b1">
+      
       </p>
         </div>
 
